@@ -1,0 +1,10 @@
+torch
+torchvision
+ultralytics>=8.0.0
+opencv-python
+pillow
+numpy
+matplotlib
+PyYAML
+transformers
+kagglehub
