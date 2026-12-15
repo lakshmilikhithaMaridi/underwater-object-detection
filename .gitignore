@@ -1,0 +1,25 @@
+# Python environments and cache
+/.venv/
+/venv/
+__pycache__/
+*.py[cod]
+
+# Datasets and generated training output (too large for GitHub)
+/RUOD/
+/RUOD_YOLO/
+/RUOD.tar*
+/SeaClear/
+/SeaClear_YOLO/
+/SeaClear_preview.jpg
+/SeaClear_original.rar
+/.kagglehub/
+/runs/
+/Underwater_Results/
+*.pt
+*.onnx
+
+# Local demonstration media and data-use paperwork
+/sample_underwater.jpg
+/test_underwater.mp4
+/underwater_30_seconds.avi
+/Data Usage Application and Commitment Letter.docx
