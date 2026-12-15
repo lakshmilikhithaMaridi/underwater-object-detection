@@ -63,11 +63,11 @@ The default device selection is automatic. Add `--device cpu` to force CPU, or `
 ## Detect objects
 
 ```powershell
-python detect.py --weights runs/detect/underwater_custom/weights/best.pt --source sample_underwater.jpg
-python detect.py --weights runs/detect/underwater_custom/weights/best.pt --source test_underwater.mp4
+python detect.py --weights runs/detect/underwater_custom/weights/best.pt --source path/to/your_underwater_image.jpg
+python detect.py --weights runs/detect/underwater_custom/weights/best.pt --source path/to/your_underwater_video.mp4
 ```
 
-Annotated predictions are saved under `runs/detect/predictions/underwater`. You can change the confidence threshold with `--conf 0.25`. The shortcuts `test_detect.py` and `video_detect.py` use the sample image and sample video by default.
+Replace the example source paths above with your own image or video. Annotated predictions are saved under `runs/detect/predictions/underwater`. You can change the confidence threshold with `--conf 0.25`. The shortcuts `test_detect.py` and `video_detect.py` default to local files named `sample_underwater.jpg` and `test_underwater.mp4`; those example media files are not included in this repository. Add your own files with those names or pass `--source` explicitly.
 
 ## Evaluate
 
