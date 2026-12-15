@@ -23,3 +23,54 @@ __pycache__/
 /test_underwater.mp4
 /underwater_30_seconds.avi
 /Data Usage Application and Commitment Letter.docx
+
+# Never commit dataset files or downloaded archives
+**/dataset/
+**/datasets/
+**/SeaClear/
+**/SeaClear_YOLO/
+**/RUOD/
+**/RUOD_YOLO/
+**/images/
+**/labels/
+**/annotations/
+**/data/
+*.tar
+*.tar.*
+*.zip
+*.rar
+*.7z
+
+# Trained weights and exported model files
+*.pt
+*.pth
+*.ckpt
+*.weights
+*.onnx
+*.engine
+
+# Local outputs, samples and personal paperwork
+/runs/
+/Underwater_Results/
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.bmp
+*.tif
+*.tiff
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.pdf
+*.doc
+*.docx
+
+# Credentials and local configuration
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
